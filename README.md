@@ -2,6 +2,8 @@
 
 Meu portfólio pessoal, desenvolvido com React, TypeScript e CSS responsivo. Apresenta minha formação em Engenharia de Software na UCSAL, meus interesses em desenvolvimento e Dados/BI, as tecnologias que estudo e meus contatos.
 
+[**Acessar portfólio online**](https://meu-portifolio-mu-kohl.vercel.app/)
+
 ## Funcionalidades
 
 - Interface responsiva com navegação adaptada para celular.
