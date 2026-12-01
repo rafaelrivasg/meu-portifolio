@@ -30,13 +30,11 @@ export const portfolio = {
     src: "/documents/Curriculo_Rafael_Rivas_Garcia.pdf",
     filename: "Curriculo_Rafael_Rivas_Garcia.pdf",
   },
-  // Preencha com uma URL HTTPS e um endereço de e-mail para mostrar os botões.
   links: {
     linkedin: "https://www.linkedin.com/in/rafaelrivas-link",
     github: "https://github.com/rafaelrivasg",
     email: "rafaelrivasgarciarrg@gmail.com",
   },
-  // Ferramentas já utilizadas; não representam níveis de domínio.
   technologies: [
     { name: "Java", category: "Linguagens", icon: "/icons/java.svg" },
     { name: "Python", category: "Linguagens", icon: "/icons/python.svg" },
@@ -64,7 +62,6 @@ export const portfolio = {
     { name: "ox_inventory", category: "Scripts e FiveM", icon: "/icons/inventory.svg" },
     { name: "ox_target", category: "Scripts e FiveM", icon: "/icons/target.svg" },
   ],
-  // Adicione aqui seus projetos pessoais reais. Uma lista vazia oculta a seção e a navegação.
   projects: [] as Project[],
 };
 
